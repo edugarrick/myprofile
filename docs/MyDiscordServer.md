@@ -8,9 +8,9 @@
 
    https://discord.com/register
 
-2. Download the Discord app from the Discord website.
+2. Enter the Discord web version.
 
-   https://discord.com/download
+   https://discord.com/channels/@me
 
 3. Join "HKCT Garrick Sir" server by click the following invitation URL.
 
